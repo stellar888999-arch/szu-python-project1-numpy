@@ -8,7 +8,7 @@
 
 - Python 3.9+；实测 Windows / Python 3.12.10 / NumPy 2.2.6 / Pillow 12.3.0 / imageio 2.37.4。imageio 仅用于课程演示。
 - assets/ 包含课程随包的 10 张图、来源及顺序清单、独立 FP32 参考输出。参考数组只用于验证。
-- 权重从畅课的 **project1-学生版.zip** 获取。解压到独立目录，将其中 **project1-numpy-student/weights/image_encoder.npz** 复制到本仓库的 **weights/image_encoder.npz**。文件约 311 MiB，保留本地、不进 Git；check.py 的 assets 阶段会核对权重与数据指纹，具体 SHA-256 见 weights/manifest.json。
+- 权重文件 **weights/image_encoder.npz**（约 311 MiB）已通过 **Git LFS** 纳入本仓库版本控制，clone 时安装 Git LFS（`git lfs install && git lfs pull`）即可直接获取；若未启用 Git LFS，也可从畅课的 **project1-学生版.zip** 解压并复制到 **weights/image_encoder.npz**。check.py 的 assets 阶段会核对权重与数据指纹，具体 SHA-256 见 weights/manifest.json。
 - 课程演示、讲义映射及练习 PDF 随原始框架保留，本次任务完成对象为 image_encoder.py 的 6 组填空。
 
 ## 运行
